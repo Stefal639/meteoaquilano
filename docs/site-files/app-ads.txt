@@ -1,0 +1,4 @@
+# Da pubblicare su https://www.meteoaquilano.it/app-ads.txt
+# Sostituisci pub-XXXXXXXXXXXXXXXX con il tuo Publisher ID AdMob
+# (AdMob > Impostazioni > Informazioni account).
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

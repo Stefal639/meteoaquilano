@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette ripresa dal sito www.meteoaquilano.it -->
+    <color name="ma_primary">#006A46</color>
+    <color name="ma_on_primary">#FFFFFF</color>
+    <color name="ma_on_primary_fixed">#002113</color>
+    <color name="ma_secondary">#46655A</color>
+    <color name="ma_secondary_container">#C8EADC</color>
+    <color name="ma_background">#F8FAF9</color>
+    <color name="ma_surface">#F8FAF9</color>
+    <color name="ma_surface_container">#ECEEED</color>
+    <color name="ma_surface_container_low">#F2F4F3</color>
+    <color name="ma_surface_container_lowest">#FFFFFF</color>
+    <color name="ma_on_surface">#191C1C</color>
+    <color name="ma_on_surface_variant">#3E4942</color>
+    <color name="ma_outline_variant">#BDCAC0</color>
+    <color name="ma_error">#BA1A1A</color>
+    <color name="ma_warning">#D97706</color>
+    <color name="ma_cold">#3B82F6</color>
+    <color name="ma_hot">#F97316</color>
+    <color name="ma_offline">#9AA59F</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

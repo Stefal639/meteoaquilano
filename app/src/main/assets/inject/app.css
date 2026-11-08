@@ -1,0 +1,32 @@
+/*
+ * Stili iniettati nelle pagine di www.meteoaquilano.it quando sono aperte
+ * dentro l'app. Sono pensati per essere riutilizzati anche dall'app iOS.
+ *
+ * L'app ha la sua barra superiore e la sua navigazione in basso, quindi
+ * nascondiamo menu e footer del sito e recuperiamo spazio sui bordi.
+ */
+
+/* Menu del sito (l'app ha la propria navigazione) */
+body > nav { display: none !important; }
+
+/* Footer del sito (link duplicati dal menu dell'app) */
+footer { display: none !important; }
+
+/* Margini più compatti su schermi piccoli */
+main {
+  padding-top: 12px !important;
+  padding-bottom: 24px !important;
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+}
+
+/* Feeling da app nativa */
+html, body {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+}
+a, button { -webkit-touch-callout: none; }
+
+/* Le tabelle larghe scorrono in orizzontale invece di sbordare */
+table { max-width: none; }

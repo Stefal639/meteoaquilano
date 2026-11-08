@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Meteo AQuilano</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_stations">Stazioni</string>
+    <string name="tab_forecasts">Previsioni</string>
+    <string name="tab_radar">Radar</string>
+    <string name="tab_webcams">Webcam</string>
+
+    <string name="menu_map">Mappa stazioni</string>
+    <string name="menu_about">Chi siamo</string>
+    <string name="menu_contact">Contattaci</string>
+    <string name="menu_facebook">Facebook</string>
+    <string name="menu_instagram">Instagram</string>
+    <string name="menu_share">Condividi l\'app</string>
+    <string name="menu_rate">Valuta l\'app</string>
+    <string name="menu_privacy">Privacy e annunci</string>
+    <string name="menu_open_browser">Apri nel browser</string>
+    <string name="menu_share_page">Condividi pagina</string>
+    <string name="menu_refresh">Aggiorna</string>
+
+    <string name="share_app_text">Meteo AQuilano: previsioni, stazioni meteo in tempo reale, radar e webcam dell\'Aquilano. Scarica l\'app: https://play.google.com/store/apps/details?id=it.meteoaquilano.app</string>
+    <string name="contact_subject">Contatto dall\'app Meteo AQuilano</string>
+
+    <string name="error_title">Nessuna connessione</string>
+    <string name="error_message">Impossibile caricare la pagina. Controlla la connessione e riprova.</string>
+    <string name="retry">Riprova</string>
+    <string name="loading">Caricamento…</string>
+    <string name="offline_cached">Sei offline: stai vedendo gli ultimi dati salvati</string>
+
+    <string name="stations_search_hint">Cerca stazione</string>
+    <string name="stations_hide_offline">Solo online</string>
+    <string name="stations_favorites">Preferite</string>
+    <string name="stations_all">Tutte le stazioni</string>
+    <string name="stations_empty">Nessuna stazione trovata</string>
+    <string name="stations_updated">Aggiornato alle %1$s</string>
+    <string name="stations_network">%1$d online · %2$d offline</string>
+    <string name="station_offline">Offline</string>
+    <string name="station_altitude">%1$s s.l.m.</string>
+    <string name="station_fav_add">Aggiungi ai preferiti</string>
+    <string name="station_fav_remove">Rimuovi dai preferiti</string>
+    <string name="station_webcam">Webcam</string>
+    <string name="favorites_hint">Tocca la stella per fissare in alto le tue stazioni preferite e usarle nel widget.</string>
+
+    <string name="radar_hint">Tocca un\'immagine per ingrandirla. Aggiornamento automatico ogni 5 minuti.</string>
+    <string name="radar_source">Fonte: %1$s</string>
+
+    <string name="webcams_search_hint">Cerca webcam</string>
+    <plurals name="webcams_count">
+        <item quantity="one">%d webcam · tocca per ingrandire</item>
+        <item quantity="other">%d webcam · tocca per ingrandire</item>
+    </plurals>
+    <string name="webcam_unavailable">Immagine non disponibile</string>
+
+    <string name="viewer_close">Chiudi</string>
+
+    <string name="widget_label">Stazione meteo</string>
+    <string name="widget_description">Temperatura e dati in tempo reale di una stazione Meteo AQuilano</string>
+    <string name="widget_config_title">Scegli la stazione per il widget</string>
+    <string name="widget_no_data">Tocca per aggiornare</string>
+</resources>

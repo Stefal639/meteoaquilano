@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.MeteoAquilano" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ma_primary</item>
+        <item name="colorOnPrimary">@color/ma_on_primary</item>
+        <item name="colorPrimaryContainer">@color/ma_secondary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ma_on_primary_fixed</item>
+        <item name="colorSecondary">@color/ma_secondary</item>
+        <item name="colorSecondaryContainer">@color/ma_secondary_container</item>
+        <item name="colorSurface">@color/ma_surface</item>
+        <item name="colorOnSurface">@color/ma_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/ma_on_surface_variant</item>
+        <item name="colorSurfaceContainer">@color/ma_surface_container</item>
+        <item name="colorSurfaceContainerLow">@color/ma_surface_container_low</item>
+        <item name="colorSurfaceContainerLowest">@color/ma_surface_container_lowest</item>
+        <item name="colorOutlineVariant">@color/ma_outline_variant</item>
+        <item name="colorError">@color/ma_error</item>
+        <item name="android:colorBackground">@color/ma_background</item>
+        <item name="android:statusBarColor">@color/ma_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/ma_surface_container</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="Theme.MeteoAquilano.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ma_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.MeteoAquilano</item>
+    </style>
+
+    <style name="Theme.MeteoAquilano.Viewer" parent="Theme.MeteoAquilano">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <item name="android:colorBackground">@android:color/black</item>
+    </style>
+
+    <style name="TextAppearance.MA.Temp" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ma_on_surface</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_map" android:icon="@drawable/ic_map" android:title="@string/menu_map" app:showAsAction="ifRoom" app:iconTint="@color/ma_primary" />
+    <item android:id="@+id/action_about" android:title="@string/menu_about" app:showAsAction="never" />
+    <item android:id="@+id/action_contact" android:title="@string/menu_contact" app:showAsAction="never" />
+    <item android:id="@+id/action_facebook" android:title="@string/menu_facebook" app:showAsAction="never" />
+    <item android:id="@+id/action_instagram" android:title="@string/menu_instagram" app:showAsAction="never" />
+    <item android:id="@+id/action_share" android:title="@string/menu_share" app:showAsAction="never" />
+    <item android:id="@+id/action_rate" android:title="@string/menu_rate" app:showAsAction="never" />
+    <item android:id="@+id/action_privacy" android:title="@string/menu_privacy" android:visible="false" app:showAsAction="never" />
+</menu>

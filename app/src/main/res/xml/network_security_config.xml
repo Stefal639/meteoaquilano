@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- Alcune webcam di terze parti sono disponibili solo in HTTP. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">witel.it</domain>
+        <domain includeSubdomains="false">109.239.247.74</domain>
+    </domain-config>
+</network-security-config>
