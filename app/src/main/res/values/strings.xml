@@ -31,6 +31,21 @@
 
     <string name="stations_search_hint">Cerca stazione</string>
     <string name="stations_hide_offline">Solo online</string>
+    <string name="sort_title">Ordina stazioni</string>
+    <string name="sort_name">Alfabetico (A–Z)</string>
+    <string name="sort_temp_asc">Temperatura attuale: dalla più bassa</string>
+    <string name="sort_temp_desc">Temperatura attuale: dalla più alta</string>
+    <string name="sort_min_asc">Minima del giorno: dalla più bassa</string>
+    <string name="sort_min_desc">Minima del giorno: dalla più alta</string>
+    <string name="sort_max_asc">Massima del giorno: dalla più bassa</string>
+    <string name="sort_max_desc">Massima del giorno: dalla più alta</string>
+    <string name="sort_chip_name">A–Z</string>
+    <string name="sort_chip_temp_asc">Temp. ↑ crescente</string>
+    <string name="sort_chip_temp_desc">Temp. ↓ decrescente</string>
+    <string name="sort_chip_min_asc">Minima ↑ crescente</string>
+    <string name="sort_chip_min_desc">Minima ↓ decrescente</string>
+    <string name="sort_chip_max_asc">Massima ↑ crescente</string>
+    <string name="sort_chip_max_desc">Massima ↓ decrescente</string>
     <string name="stations_favorites">Preferite</string>
     <string name="stations_all">Tutte le stazioni</string>
     <string name="stations_empty">Nessuna stazione trovata</string>

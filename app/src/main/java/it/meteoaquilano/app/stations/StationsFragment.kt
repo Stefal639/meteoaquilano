@@ -37,6 +37,7 @@ class StationsFragment : Fragment(), TabContent {
     private var data: NetworkData? = null
     private var loadJob: Job? = null
     private var autoRefresh: Job? = null
+    private var sort = StationSort.NAME
 
     override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, state: Bundle?): View {
         _b = FragmentStationsBinding.inflate(inflater, container, false)
@@ -62,6 +63,10 @@ class StationsFragment : Fragment(), TabContent {
         b.swipe.setOnRefreshListener { load(force = true) }
         b.search.doAfterTextChanged { render() }
         b.onlyOnline.setOnCheckedChangeListener { _, _ -> render() }
+        sort = StationSort.load(requireContext())
+        updateSortChip()
+        b.sort.setOnClickListener { chooseSort() }
+        b.sort.setOnCloseIconClickListener { chooseSort() }
         b.state.stateRetry.setOnClickListener { load(force = true) }
 
         load(force = false)
@@ -124,10 +129,11 @@ class StationsFragment : Fragment(), TabContent {
         val onlyOnline = b.onlyOnline.isChecked
         val favIds = favorites.ids()
 
-        val filtered = d.stations.filter { s ->
+        val filtered = sort.sort(d.stations.filter { s ->
             (query.isEmpty() || s.name.contains(query, ignoreCase = true)) && (!onlyOnline || s.online)
-        }
-        val favStations = favIds.mapNotNull { id -> filtered.firstOrNull { it.id == id } }
+        })
+        // Anche le preferite seguono l'ordinamento scelto.
+        val favStations = filtered.filter { it.id in favIds }
         val rows = mutableListOf<StationRow>()
         if (favStations.isNotEmpty()) {
             rows += StationRow.Header(getString(R.string.stations_favorites))
@@ -152,6 +158,29 @@ class StationsFragment : Fragment(), TabContent {
         if (filtered.isEmpty()) showState(loading = false, message = getString(R.string.stations_empty))
             .also { b.state.stateRetry.isVisible = false; b.state.stateIcon.isVisible = false }
         else b.state.stateRoot.isVisible = false
+    }
+
+    private fun chooseSort() {
+        val options = StationSort.entries
+        com.google.android.material.dialog.MaterialAlertDialogBuilder(requireContext())
+            .setTitle(R.string.sort_title)
+            .setSingleChoiceItems(
+                options.map { getString(it.label) }.toTypedArray(),
+                options.indexOf(sort),
+            ) { dialog, which ->
+                sort = options[which]
+                StationSort.save(requireContext(), sort)
+                updateSortChip()
+                render()
+                b.list.post { b.list.scrollToPosition(0) }
+                dialog.dismiss()
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    private fun updateSortChip() {
+        b.sort.text = getString(sort.chipLabel)
     }
 
     override fun onTabReselected() {
