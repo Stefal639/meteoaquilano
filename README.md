@@ -15,6 +15,7 @@ sono **native**.
 | **Previsioni** | Web ottimizzato | Pagina previsioni del sito (mappa Leaflet compresa) |
 | **Radar** | **Nativa** | Radar, satellite (GIF animate) e carte sinottiche, con zoom a schermo intero e aggiornamento automatico |
 | **Webcam** | **Nativa** | Galleria a griglia di oltre 40 webcam, con ricerca e zoom |
+| **Mappa** | **Nativa** | Pulsante mappa nelle schede Stazioni e Webcam. Selettore "Stazioni meteo / Webcam", stazioni come palline colorate con la temperatura (scala da blu scuro a -30 °C a rosso scuro a +40 °C, con legenda), popup con min/max/raffica e "Apri stazione", webcam con anteprima |
 | Dettaglio stazione, Mappa, Chi siamo, Area riservata | Web | Si aprono in una schermata dedicata con "indietro", condividi e "apri nel browser" |
 | **Widget Home** | **Nativo** | Temperatura, minime/massime, pioggia e raffica di una stazione scelta dall'utente |
 
@@ -114,6 +115,12 @@ app/src/main/
 │   └── ads/AdsManager.kt   AdMob + consenso UMP
 └── res/                    layout, icone, colori del sito, testi in italiano
 ```
+
+### Mappa
+La mappa (`assets/map/`) è una pagina Leaflet 1.9.4 inclusa nell'app, con le stesse mappe di base del sito
+(TopPlusOpen del BKG). Coordinate e dati arrivano dai due array JSON che la pagina `/stations`
+contiene per la sua mappa (`window.stations` e `window.webcams`), letti da `map/MapData.kt`.
+Scala colori e dimensione delle palline sono all'inizio di `assets/map/map.js` e in `map.css`.
 
 ### Dipendenza dall'HTML del sito
 Il sito non offre un'API, quindi stazioni e webcam vengono lette dalla pagina

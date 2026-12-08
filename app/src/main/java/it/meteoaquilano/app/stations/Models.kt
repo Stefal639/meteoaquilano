@@ -28,6 +28,8 @@ data class Webcam(
 data class NetworkData(
     val stations: List<Station>,
     val webcams: List<Webcam>,
+    /** Coordinate e dati per la mappa (JSON incorporato nella pagina). */
+    val map: it.meteoaquilano.app.map.MapData,
     /** Momento del download (epoch ms). */
     val fetchedAt: Long,
     /** True se i dati vengono dalla copia salvata perché la rete non è disponibile. */

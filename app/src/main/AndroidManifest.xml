@@ -70,6 +70,12 @@
             android:parentActivityName=".MainActivity" />
 
         <activity
+            android:name=".map.MapActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
             android:name=".radar.ImageViewerActivity"
             android:exported="false"
             android:theme="@style/Theme.MeteoAquilano.Viewer" />

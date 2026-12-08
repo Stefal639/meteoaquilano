@@ -7,7 +7,6 @@ object Site {
     const val BASE = BuildConfig.SITE_URL
     const val HOME = "$BASE/"
     const val STATIONS = "$BASE/stations"
-    const val STATIONS_MAP = "$BASE/stations#mappa"
     const val FORECASTS = "$BASE/forecasts"
     const val ABOUT = "$BASE/chisiamo"
 

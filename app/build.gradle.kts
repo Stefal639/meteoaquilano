@@ -116,4 +116,6 @@ dependencies {
     implementation("com.google.android.ump:user-messaging-platform:3.1.0")
 
     testImplementation("junit:junit:4.13.2")
+    // org.json reale per i test JVM (quello di android.jar è solo uno stub)
+    testImplementation("org.json:json:20240303")
 }

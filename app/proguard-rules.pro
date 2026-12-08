@@ -1,6 +1,7 @@
 # Bridge JavaScript usato dalla WebView (i metodi @JavascriptInterface
 # vengono chiamati per nome dal JS iniettato e non devono essere offuscati).
--keepclassmembers class it.meteoaquilano.app.web.AppJsBridge {
+# Vale per tutti i bridge (WebView del sito e mappa).
+-keepclassmembers class * {
     @android.webkit.JavascriptInterface <methods>;
 }
 -keepattributes JavascriptInterface

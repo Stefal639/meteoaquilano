@@ -11,6 +11,7 @@ import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.commitNow
 import it.meteoaquilano.app.ads.AdsManager
+import it.meteoaquilano.app.map.MapActivity
 import it.meteoaquilano.app.databinding.ActivityMainBinding
 import it.meteoaquilano.app.radar.RadarFragment
 import it.meteoaquilano.app.stations.StationsFragment
@@ -118,7 +119,8 @@ class MainActivity : AppCompatActivity(), Navigator {
             binding.bottomNav.menu.findItem(tab.menuId)?.isChecked = true
         }
         binding.toolbar.title = getString(tab.title)
-        binding.toolbar.menu.findItem(R.id.action_map)?.isVisible = tab == MainTab.STATIONS
+        binding.toolbar.menu.findItem(R.id.action_map)?.isVisible =
+            tab == MainTab.STATIONS || tab == MainTab.WEBCAMS
     }
 
     private fun createFragment(tab: MainTab): Fragment = when (tab) {
@@ -133,7 +135,12 @@ class MainActivity : AppCompatActivity(), Navigator {
         binding.toolbar.inflateMenu(R.menu.main_overflow)
         binding.toolbar.setOnMenuItemClickListener { item ->
             when (item.itemId) {
-                R.id.action_map -> Nav.openPage(this, Site.STATIONS_MAP, getString(R.string.menu_map))
+                R.id.action_map -> startActivity(
+                    MapActivity.intent(
+                        this,
+                        if (current == MainTab.WEBCAMS) MapActivity.LAYER_WEBCAMS else MapActivity.LAYER_STATIONS,
+                    )
+                )
                 R.id.action_about -> Nav.openPage(this, Site.ABOUT, getString(R.string.menu_about))
                 R.id.action_contact -> Links.email(this)
                 R.id.action_facebook -> Links.openInBrowser(this, Site.FACEBOOK)

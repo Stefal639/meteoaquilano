@@ -8,7 +8,7 @@
     <string name="tab_radar">Radar</string>
     <string name="tab_webcams">Webcam</string>
 
-    <string name="menu_map">Mappa stazioni</string>
+    <string name="menu_map">Mappa</string>
     <string name="menu_about">Chi siamo</string>
     <string name="menu_contact">Contattaci</string>
     <string name="menu_facebook">Facebook</string>
@@ -57,6 +57,10 @@
     <string name="station_fav_remove">Rimuovi dai preferiti</string>
     <string name="station_webcam">Webcam</string>
     <string name="favorites_hint">Tocca la stella per fissare in alto le tue stazioni preferite e usarle nel widget.</string>
+
+    <string name="map_title">Mappa</string>
+    <string name="map_layer_stations">Stazioni meteo</string>
+    <string name="map_layer_webcams">Webcam</string>
 
     <string name="radar_hint">Tocca un\'immagine per ingrandirla. Aggiornamento automatico ogni 5 minuti.</string>
     <string name="radar_source">Fonte: %1$s</string>

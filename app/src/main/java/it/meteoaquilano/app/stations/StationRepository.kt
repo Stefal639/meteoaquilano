@@ -2,6 +2,7 @@ package it.meteoaquilano.app.stations
 
 import android.content.Context
 import it.meteoaquilano.app.Site
+import it.meteoaquilano.app.map.MapDataParser
 import it.meteoaquilano.app.util.Http
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -54,7 +55,7 @@ class StationRepository private constructor(private val context: Context) {
     private fun parse(html: String, at: Long, fromCache: Boolean): NetworkData {
         val (stations, webcams) = StationParser.parse(html, Site.BASE)
         if (stations.isEmpty() && !fromCache) throw IOException("Formato pagina non riconosciuto")
-        return NetworkData(stations, webcams, at, fromCache)
+        return NetworkData(stations, webcams, MapDataParser.parse(html), at, fromCache)
     }
 
     companion object {
